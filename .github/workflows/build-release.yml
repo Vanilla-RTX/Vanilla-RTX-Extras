@@ -19,9 +19,15 @@ env:
   BUNDLE_NAME_PREFIX: All-Vanilla-RTX-Extras-Bundle # <-- optional: name for the bundle .mcaddon (year.month.day is always appended)
   ENHANCEMENTS_DIR_NAME: __enhancements # <-- optional: change if this repo uses a different folder name
   EXCLUDE_PATHS: "__VAULT" # <-- optional: comma-separated repo-relative folders to fully ignore
+  CHANGELOG_URL: "" # <-- optional: human-written changelog the release notes link to, jumping to the newest version's heading
   INDEX_FILE_NAME: index.json # <-- optional: machine-readable index of every pack, read by the Vanilla RTX App's pack updater
   RELEASE_NOTES_FOOTER: |
-    Download and import each individual `.mcpack`, or get the `.mcaddon` bundle which contains all of the `.mcpack` files in one package, importing the bundle imports all packs at once.
+    ### How to install
+
+    Download and import each `.mcpack` on its own, or get the `.mcaddon` bundle, which imports every pack at once.
+
+    > P.S. The [Vanilla RTX App](https://github.com/vanilla-rtx/Vanilla-RTX-App) can automatically install and update these packs, so you won't have to manually download them from here again.
+
 
 permissions:
   contents: write # needed to create/delete the Release and its tag
